@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pisang Lumer - Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brown-1:#4b2b1f;
+      --brown-2:#7b492d;
+      --yellow-1:#ffd24d;
+      --cream:#fff1c9;
+      --accent:#ffcc33;
+      --card-bg:rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;background:linear-gradient(180deg,#f6e9a6 0%, #fff 100%);color:#2b2b2b}
+
+    /* Hero */
+    .hero{
+      background: radial-gradient(circle at 20% 10%, #6b3f2a 0%, #4b2b1f 35%), linear-gradient(180deg, rgba(0,0,0,0.08), rgba(0,0,0,0.12));
+      color:var(--cream);
+      padding:48px 16px 24px;
+      position:relative;
+      overflow:hidden;
+    }
+    .hero-inner{max-width:1100px;margin:0 auto;display:flex;gap:24px;align-items:flex-start}
+    .logo{flex:0 0 420px}
+    .brand{font-family:'Playfair Display',serif;font-size:72px;line-height:0.9;color:var(--yellow-1);text-shadow:2px 4px 0 rgba(0,0,0,0.25);}
+    .subtitle{margin-top:6px;font-weight:600;color:#ffd;}
+
+    /* Decorative banana - replace with image if available */
+    .hero-art{flex:1;display:flex;justify-content:flex-end}
+    .hero-art img{max-width:220px;transform:rotate(-12deg);filter:drop-shadow(0 10px 12px rgba(0,0,0,0.35));}
+
+    /* Main card */
+    .menu-card{max-width:1100px;margin: -40px auto 32px;background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.88));border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,0.12)}
+    .menu-header{display:flex;justify-content:center}
+    .menu-title{background:var(--brown-1);color:var(--cream);padding:8px 16px;border-radius:20px;font-weight:700}
+
+    .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+    .menu-col{padding:12px}
+    .menu-item{display:flex;justify-content:space-between;padding:8px 6px;border-bottom:1px dashed rgba(0,0,0,0.06)}
+    .menu-item .name{font-weight:600}
+    .price{font-weight:700}
+    .note{font-size:12px;color:#6b6b6b}
+
+    /* Gallery */
+    .gallery{max-width:1100px;margin:12px auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .thumb{background:#fff;border-radius:8px;padding:6px;box-shadow:0 4px 10px rgba(0,0,0,0.06);display:flex;align-items:center;justify-content:center;height:84px;overflow:hidden}
+    .thumb img{max-width:100%;max-height:100%;object-fit:cover}
+
+    /* Footer */
+    footer{max-width:1100px;margin:18px auto;padding:14px;background:linear-gradient(90deg,#fff,#fff);border-radius:12px;display:flex;justify-content:space-between;align-items:center}
+    .contact{display:flex;gap:12px;align-items:center}
+    .address{font-size:14px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero-inner{flex-direction:column;align-items:flex-start}
+      .brand{font-size:48px}
+      .menu-grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:480px){
+      .brand{font-size:34px}
+      .hero{padding:28px 12px}
+      .menu-card{margin:-24px 12px}
+      .gallery{grid-template-columns:repeat(2,1fr);gap:8px}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="logo">
+        <div class="brand">Piscok Rusdi Asli Ngawi<br/>LumerBanget !!!</div>
+        <div class="subtitle">Pisang Cokelat Lumer &amp; Topping Muwani</div>
+      </div>
+      <div class="hero-art">
+        <!-- Ganti src dengan ilustrasi pisang / cokelat untuk efek visual -->
+        <img src="/gambr ilustrasi/banana_png_otewe-removebg-preview.png" alt="banana">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="menu-card">
+      <div class="menu-header"><div class="menu-title">Daftar Menu</div></div>
+      <div class="menu-grid">
+        <div class="menu-col">
+          <div class="menu-item"><div class="name">King Latina</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Banana Milk + Keju</div>
+
+          <div class="menu-item"><div class="name">Escobar</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Don Topping Oreo</div>
+
+          <div class="menu-item"><div class="name">Cosa Nostra</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Strawberry + Keju</div>
+
+          <div class="menu-item"><div class="name">Dawood Ibrahim</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Vanilla + Keju</div>
+
+          <div class="menu-item"><div class="name">Alpacino</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Cappuccino + Choco Chips</div>
+
+          <div class="menu-item"><div class="name">El Chapo</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Tiramisu + Choco Chips</div>
+        </div>
+
+        <div class="menu-col">
+          <div class="menu-item"><div class="name">Don Carleone</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Matcha + Choco Chips</div>
+
+          <div class="menu-item"><div class="name">Los Zetes</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Coklat + Choco Chips</div>
+
+          <div class="menu-item"><div class="name">Teflon Don</div><div class="price">15k</div></div>
+          <div class="note">Pisang Cokelat dengan Topping Blueberry + Oreo</div>
+
+          <div class="menu-item"><div class="name">Mix Sisilia</div><div class="price">18k</div></div>
+          <div class="note">(Lava/Keju/Greentea/Caramel) + Oreo</div>
+
+          <div class="menu-item"><div class="name">Mix Sinaloa</div><div class="price">18k</div></div>
+          <div class="note">(Greentea/Strawberry/Chocolate) + Choco Chips</div>
+
+          <div class="menu-item"><div class="name">Miguel Angel</div><div class="price">20k</div></div>
+          <div class="note">Varian Spesial</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" aria-label="Galeri produk">
+      <!-- Ganti src dengan foto asli produk -->
+      <div class="kinglatina"><img src="gambr ilustrasi/ini buktinya.jpeg" alt="piscokontol"></div>
+      <div class="piscokgg"><img src="/assets/thumb2.jpg" alt="pisangcokenak"></div>
+      <div class="piscokgg"><img src="/assets/thumb3.jpg" alt="pisangcokenak"></div>
+      <div class="piscokgg"><img src="/assets/thumb4.jpg" alt="pisangcokenak"></div>
+      <div class="piscokgg"><img src="/assets/thumb5.jpg" alt="pisangcokenak"></div>
+      <div class="piscokgg"><img src="/assets/thumb6.jpg" alt="pisangcokenak"></div>
+      <div class="piscokgg"><img src="/assets/thumb7.jpg" alt="pisangcokenak"></div>
+      <div class="piscokgg"><img src="/assets/thumb8.jpg" alt="pisangcokenak"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contact">
+      <div class="address">Jln. Makam Bungkarno - Jalan Ngawi penuh muani</div>
+    </div>
+    <div class="social">📞 0831 1233 0029 &nbsp; | &nbsp; @holliwud_</div>
+  </footer>
+
+  <!-- Catatan:
+    1) Ganti semua file di folder /assets/ (banana-hero.png, thumb1.jpg, dst) dengan aset gambar yang Anda miliki.
+    2) Jika mau, saya bisa konversi ini ke React + Tailwind atau menambahkan animasi.
+  -->
+</body>
+</html>
